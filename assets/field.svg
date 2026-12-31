@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="364" viewBox="0 0 1120 364" role="img" aria-labelledby="title desc">
+  <title id="title">Rajesh Kanakamedala · Senior Software Engineer</title>
+  <desc id="desc">An isometric farm on a microchip connects precision agriculture with embedded software, Android and the web.</desc>
+  <style>
+    .compact { display: none }
+    @media (max-width: 560px) {
+      .full { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <radialGradient id="night" cx=".78" cy=".4" r=".75">
+      <stop stop-color="#154751"/><stop offset=".52" stop-color="#0b2534"/><stop offset="1" stop-color="#091a2a"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".43" stop-color="white" stop-opacity="0"/><stop offset=".65" stop-color="white"/>
+    </linearGradient>
+    <mask id="edge"><rect width="1120" height="364" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1120" height="364" rx="21"/></clipPath>
+    <pattern id="matrix" width="36" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 9 18 0 36 9 18 18Z" fill="none" stroke="#61cdd2" stroke-opacity=".07"/>
+      <circle cx="18" r="1.25" fill="#75c6cb" opacity=".2"/>
+    </pattern>
+    <linearGradient id="substrate" x2="0" y2="1">
+      <stop stop-color="#15777c"/><stop offset="1" stop-color="#103647"/>
+    </linearGradient>
+    <linearGradient id="meadow" x2=".9" y2=".65">
+      <stop stop-color="#5cbc82"/><stop offset="1" stop-color="#b7d864"/>
+    </linearGradient>
+    <linearGradient id="wheat" x2=".42" y2="1">
+      <stop stop-color="#ffdb61"/><stop offset="1" stop-color="#fba842"/>
+    </linearGradient>
+    <pattern id="rows" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M1 0V9" stroke="#ae6416" stroke-width="2.3" opacity=".52"/>
+      <path d="M4 0V9" stroke="#fff79c" stroke-width="2.5" opacity=".72"/>
+    </pattern>
+    <pattern id="greens" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#287a59"/>
+      <path d="M0 4H9" stroke="#72ce68" stroke-width="5"/>
+      <path d="M0 2H9" stroke="#b9ee77" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="orchard" width="11" height="12" patternUnits="userSpaceOnUse">
+      <rect width="11" height="12" fill="#58ad57"/>
+      <path d="M3 0V12" stroke="#256c4a" stroke-width="4"/>
+      <path d="M6 0V12" stroke="#aee663" stroke-width="2"/>
+    </pattern>
+    <g id="via"><circle r="5" fill="#0c2535" stroke="#36949a" stroke-width="1.6"/><circle r="2" fill="#93fff5"/></g>
+    <g id="led">
+      <circle r="12" opacity=".08" fill="#acffed"/><circle r="6" fill="#47e8d1" opacity=".45"/><circle r="3.2" fill="#dafff1"/>
+    </g>
+    <g id="pin">
+      <path d="M0 0l-8 4v14l8-4" fill="#ad622c"/>
+      <path d="M-8 4l-8-4v14l8 4" fill="#ffc75d"/>
+      <path d="M0 0l-8 4-8-4 8-4" fill="#ffe99d"/>
+    </g>
+    <g id="pinRow">
+      <use xlink:href="#pin"/><use xlink:href="#pin" x="15" y="7.5"/><use xlink:href="#pin" x="30" y="15"/>
+      <use xlink:href="#pin" x="45" y="22.5"/><use xlink:href="#pin" x="60" y="30"/><use xlink:href="#pin" x="75" y="37.5"/>
+    </g>
+    <g id="pins">
+      <use xlink:href="#pinRow" x="-180" y="214"/><use xlink:href="#pinRow" x="-90" y="259"/>
+    </g>
+    <g id="traces" fill="none" stroke="#33848b" stroke-width="1.65" stroke-linejoin="round">
+      <path d="M-145 146l-50-25h-104l-83-41h-109m328 83-59-29h-107m141 43-53-26h-143l-50 25h-48"/>
+      <path d="M-207 183h-46l-42 21h-171m307 14-64 32h-145m222-18-69 34h-96l-93 46h-92"/>
+      <path d="M-126 243l-82 41h-61l-71 36h-112M-98 253l-170 85h-130M-65 269l-213 107M-42 286l-193 97"/>
+      <path d="M-113 126l-48-24h-49l-66-33h-84m269 44-49-24h-26l-126-63h-167M-62 99-309-24"/>
+      <path stroke="#5ce4d8" d="M-180 174l-46-23h-85m185 92-82 41h-61l-71 36h-36M-91 113l-49-24h-26l-48-24"/>
+      <path stroke="#efb859" d="M-159 218l-64 32h-56m214 19-119 60"/>
+      <use xlink:href="#via" x="-329" y="134"/><use xlink:href="#via" x="-269" y="284"/>
+      <use xlink:href="#via" x="-360" y="69"/><use xlink:href="#via" x="-253" y="183"/>
+      <use xlink:href="#led" x="-311" y="151"/><use xlink:href="#led" x="-214" y="65"/>
+      <use xlink:href="#led" x="-376" y="320"/><use xlink:href="#led" x="-208" y="284"/>
+      <circle cx="-279" cy="250" r="3.8" fill="#ffd277" stroke="none"/><circle cx="-184" cy="329" r="3.8" fill="#ffd277" stroke="none"/>
+    </g>
+    <g id="pine">
+      <path d="M0 0l-16 3-9-4 19-4 9 2Z" fill="#1c574b" opacity=".35"/>
+      <path d="M0 0v-13" stroke="#513e31" stroke-width="4"/>
+      <path d="M0-52-11-22h4l-8 15L0-2l13-6-7-14h4Z" fill="#095956"/>
+      <path d="M0-52 10-22H6l7 14L0-2 2-19-3-18Z" fill="#109968"/>
+      <path d="M0-52 5-34 0-31-4-37Z" fill="#7dd268"/>
+    </g>
+    <g id="sensor" fill="none" stroke="#f6fffd">
+      <ellipse rx="14" ry="7" stroke-opacity=".72" stroke-width="1.6"/>
+      <ellipse rx="7" ry="3.5" fill="#e2ffff"/>
+      <path d="M0 0v-52" stroke-width="1.8"/>
+      <circle cy="-52" r="8" fill="#123a4b" stroke="#87fff5" stroke-width="2"/>
+      <circle cy="-52" r="3" fill="#b4fffa" stroke="none"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="364" fill="url(#night)"/>
+    <g mask="url(#edge)">
+      <rect width="1120" height="364" fill="url(#matrix)"/>
+      <g transform="translate(836)">
+        <use xlink:href="#traces"/><use xlink:href="#traces" transform="scale(-1 1)"/>
+        <path d="M0 302v54M-18 308l-100 50h-68M18 308l116 58" fill="none" stroke="#358388" stroke-width="1.5"/>
+      </g>
+    </g>
+    <!-- The circuit-trace monogram from rajesh.venkatasudha.com -->
+    <g transform="translate(54 43) scale(.085)" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#8be8ed">
+        <path d="M10.889,454.348l0,-399.573l290.092,0l71.729,71.729l0,122.088l-28.921,28.921l-208.149,0l0,-43.618l179.119,0c0,0 15.399,-11.347 15.399,-15.399l0,-80.239l-40.119,-40.119l-230.585,0l0,356.212l-21.349,21.349"/>
+        <path d="M99.796,126.503l-1.571,327.844"/>
+        <path d="M25.229,16.421l283.596,0l100.321,91.119l0,149.4l-30.925,31.517"/>
+        <path d="M152.66,320.068l142.517,142.517l155.744,0"/>
+        <path d="M169.694,303.708l132.649,132.649l137.245,0"/>
+        <path d="M228.299,321.708l86.046,86.046l60.653,0l-89.355,-89.355"/>
+        <circle id="bottom_circle1" cx="30.023" cy="483.895" r="8.199"/>
+        <circle id="top_circle1" cx="13.754" cy="15.754" r="8.199"/>
+      </g>
+      <g stroke="#eec167">
+        <path d="M479.587,13.088l0,475.004"/>
+        <path d="M512.013,13.088l0,475.004l0,-475.004"/>
+        <path d="M543.906,13.088l0,475.004"/>
+        <path d="M581.796,251.801l238.658,-238.658l43.979,0"/>
+        <path d="M554.146,336.687l296.974,-296.974"/>
+        <path d="M884.653,67.218l-202.25,202.25l169.002,167.55c19.653,19.093 2.153,38.867 -17.222,19.492l-171.846,-167.489"/>
+        <path d="M670.342,344.02l150.894,144.738l54.531,0"/>
+        <path d="M753.206,292.513l164.11,153.823"/>
+        <circle id="bottom_circle" cx="892.712" cy="487.919" r="8.199"/>
+        <circle id="top_circle" cx="879.378" cy="13.754" r="8.199"/>
+      </g>
+    </g>
+    <path d="M155 49v31" stroke="#547888" stroke-width="1.5"/>
+    <text class="full" x="180" y="72" fill="#c0e8e7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="bold" font-size="19" letter-spacing="2.5">SENIOR SOFTWARE ENGINEER</text>
+    <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+      <text x="48" y="173" font-size="86" fill="#f4f8fa" font-weight="700" letter-spacing="-3.4">Rajesh</text>
+      <text x="48" y="252" font-size="79" fill="#f4f8fa" font-weight="700" letter-spacing="-3.5">Kanakamedala</text>
+      <text class="full" x="54" y="316" font-size="24" fill="#a3e4e4" font-weight="500">Embedded Linux<tspan fill="#f4c86f">  /  </tspan>Android<tspan fill="#f4c86f">  /  </tspan>Full-stack web</text>
+      <text class="compact" x="176" y="76" font-size="32" font-weight="600" fill="#c0e8e7">Senior Software Engineer</text>
+      <text class="compact" x="54" y="322" font-size="39" fill="#a3e4e4">Linux <tspan fill="#f4c86f">/</tspan> Android <tspan fill="#f4c86f">/</tspan> Web</text>
+    </g>
+    <!-- Microcontroller and gold contacts -->
+    <g transform="translate(836)">
+      <path d="M-226 206 0 93l226 113L0 319Z" fill="#061520" opacity=".7" transform="translate(0 14)"/>
+      <path d="M-224 180v25L0 317l224-112v-25Z" fill="#235263" stroke="#051d2a" stroke-linejoin="round" stroke-width="3"/>
+      <path d="M0 292v25l224-112v-25Z" fill="#0b293a"/>
+      <path d="M-224 191 0 303l224-112" stroke="#468796" stroke-width="1.5" fill="none"/>
+      <use xlink:href="#pins"/><use xlink:href="#pins" transform="scale(-1 1)"/>
+      <path d="M-224 180 0 68l224 112L0 292Z" fill="url(#substrate)" stroke="#73e4db" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M-205 180 0 77.5 205 180 0 282.5Z" fill="#0a2633" stroke="#328888" stroke-width="3"/>
+      <path d="M-195 166v12L0 275l195-97v-12Z" fill="#227d7e"/>
+      <path d="M0 263.5V275l195-97v-12Z" fill="#123f50"/>
+      <path d="M-195 169 0 266.5 195 169" stroke="#5cfceb" stroke-width="4.5" fill="none"/>
+      <path d="M-196 140v23L0 261l196-98v-23Z" fill="#835140"/>
+      <path d="M-196 151 0 249l196-98v12L0 261l-196-98Z" fill="#593a36"/>
+      <path d="M0 238v23l196-98v-23Z" fill="#3f2730" opacity=".58"/>
+      <path d="M-196 140 0 238l196-98" stroke="#86c461" stroke-width="7" fill="none"/>
+      <!-- Plots in local coordinates on the top plane of the chip -->
+      <g transform="matrix(1 .5 -1 .5 0 42)">
+        <rect width="196" height="196" fill="url(#meadow)"/>
+        <rect x="78" width="118" height="77" fill="url(#greens)"/>
+        <path d="M0 101h70q31 0 31 28v67H0Z" fill="url(#wheat)"/>
+        <path d="M0 101h70q31 0 31 28v67H0Z" fill="url(#rows)"/>
+        <rect x="110" y="88" width="86" height="108" rx="2" fill="url(#orchard)"/>
+        <path d="M0 94H55C97 94 90 82 125 82H196M106 196V132Q106 97 85 91" fill="none" stroke="#ffe2a0" stroke-width="6"/>
+        <path d="M0 94H55C97 94 90 82 125 82H196" fill="none" stroke="#fff6cc" stroke-width="2"/>
+        <path d="M112 130h84m-84 23h84" stroke="#215e4a" stroke-width="2" opacity=".65"/>
+        <path d="M0 0h196v196H0Z" fill="none" stroke="#d8ed9c" stroke-width="1.5"/>
+      </g>
+      <use xlink:href="#pine" transform="translate(34 91) scale(.77)"/>
+      <use xlink:href="#pine" transform="translate(18 90) scale(.94)"/>
+      <use xlink:href="#pine" transform="translate(-55 91) scale(.82)"/>
+      <use xlink:href="#pine" transform="translate(-90 101) scale(.7)"/>
+      <!-- Grain silo -->
+      <g transform="translate(-75 89)">
+        <path d="M-11 0v-39h22V0q-10 8-22 0" fill="#bdd3cd"/>
+        <path d="M-11 0v-39h8V4l-8-4" fill="#7b9baf"/>
+        <path d="M-11-39q10 8 22 0L0-51Z" fill="#325064"/>
+        <path d="M0-51 11-39 1-36Z" fill="#6f96a4"/>
+        <path d="M-11-31q10 8 22 0m-22 12q10 8 22 0" stroke="#e3f0df" stroke-width="2" fill="none"/>
+      </g>
+      <!-- Barn -->
+      <path d="M-69 96-22 85 21 106-18 125-87 99Z" fill="#305c47" opacity=".53"/>
+      <path d="M-66 99V68l36 18v31Z" fill="#c04a38"/>
+      <path d="M-30 117V86l22-34 22 12v31Z" fill="#f37349"/>
+      <path d="M-58 76v26m9-22v26m9-22v27" stroke="#8b3634" stroke-width="2.5"/>
+      <path d="M-20 111V89L4 77v23Z" fill="#863235"/>
+      <path d="M-20 111V89L4 77v23m-24 11L4 77m-24 12 24 11m-12-17v22" stroke="#ffebc0" stroke-width="2.65" fill="none"/>
+      <path d="M-13 78V68l10-5v10Z" fill="#1f3740" stroke="#ffe3af" stroke-width="2"/>
+      <path d="M-74 68-51 31-8 52-31 90Z" fill="#284055"/>
+      <path d="M-66 63-24 84m-36-30 42 21m-36-30 41 21" stroke="#456575" stroke-width="1.6"/>
+      <path d="M-51 31l43 21 25 14-42-21Z" fill="#577788"/>
+      <path d="M-74 68-31 90-8 52l25 14M-30 90v27M13 66v29" stroke="#ffe8bc" stroke-width="3" fill="none" stroke-linejoin="round"/>
+      <use xlink:href="#pine" transform="translate(52 102) scale(.54)"/>
+      <use xlink:href="#pine" transform="translate(28 109) scale(.72)"/>
+      <use xlink:href="#pine" transform="translate(42 117) scale(.42)"/>
+      <use xlink:href="#sensor" transform="translate(-116 152) scale(.82)"/>
+      <use xlink:href="#sensor" transform="translate(116 124)"/>
+      <!-- Tractor, travelling along the crop rows -->
+      <g transform="translate(4 187)">
+        <path d="M-50 6-2-14 34-2-12 22Z" fill="#123b39" opacity=".58"/>
+        <path d="M-12-14 13-2" stroke="#102b3c" stroke-width="23" stroke-linecap="round"/>
+        <path d="M-26 1-7 11" stroke="#102b3c" stroke-width="15" stroke-linecap="round"/>
+        <path d="M-14-27 7-17 19-22V-6L-1 4-14-4Z" fill="#d67920"/>
+        <path d="M-14-27 7-17V-4L-14-14Z" fill="#326073" stroke="#122f3c" stroke-width="2"/>
+        <path d="M7-17 19-23V-8L7-3Z" fill="#98dae4" stroke="#122f3c" stroke-width="2"/>
+        <path d="M-17-28 1-37 23-26 6-17Z" fill="#ffdf70"/>
+        <path d="M-17-28 6-17 23-26" stroke="#ffa32b" stroke-width="3.5" fill="none"/>
+        <path d="M-33-5-13-15 7-5-12 5Z" fill="#ffd354"/>
+        <path d="M-33-5-12 5v10L-33 5Z" fill="#bc5b21"/>
+        <path d="M-12 5 7-5V6L-12 15Z" fill="#ee9221"/>
+        <path d="M-29-1-17 5v5L-29 4Z" fill="#132f39"/>
+        <path d="M-19-8v-14" stroke="#162c3d" stroke-width="3"/>
+        <g transform="matrix(1 -.32 0 1 18 -1)">
+          <circle r="13" fill="#132735"/><circle r="7" fill="#ffac23"/><circle r="3" fill="#ffe89c"/>
+          <circle cx="-24" cy="4" r="9" fill="#132735"/><circle cx="-24" cy="4" r="4.8" fill="#ffd256"/>
+        </g>
+        <path d="M3-8 22-17l5 3" fill="none" stroke="#ffb92e" stroke-width="4"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="116" font-family="Helvetica,Arial,sans-serif" font-weight="600" fill="#f4f8fa">
+  <title>Language share by bytes in the featured projects. C++ 52.5%, TypeScript 42.7%, CMake 4.0%, Other 0.8%</title>
+  <style>
+    .wide {font-size: 16px}
+    .narrow {display: none}
+    @media (max-width: 735px) { .wide {font-size: 13px} }
+    @media (max-width: 615px) { .wide {display: none} .narrow {display: inline; font-size: 13px} }
+    @media (max-width: 320px) { .narrow {font-size: 11px} }
+  </style>
+  <defs>
+    <g id="lang0"><circle cx="5" cy="-4" r="4.5" fill="#70e0d0"/><text x="16">C++<tspan dx="7" fill="#bdd3df" font-weight="400">52.5%</tspan></text></g>
+    <g id="lang1"><circle cx="5" cy="-4" r="4.5" fill="#ffd073"/><text x="16">TypeScript<tspan dx="7" fill="#bdd3df" font-weight="400">42.7%</tspan></text></g>
+    <g id="lang2"><circle cx="5" cy="-4" r="4.5" fill="#a1baff"/><text x="16">CMake<tspan dx="7" fill="#bdd3df" font-weight="400">4.0%</tspan></text></g>
+    <g id="lang3"><circle cx="5" cy="-4" r="4.5" fill="#d49df2"/><text x="16">Other<tspan dx="7" fill="#bdd3df" font-weight="400">0.8%</tspan></text></g>
+  </defs>
+  <rect width="100%" height="116" rx="13" fill="#0c2232"/>
+  <text x="4%" y="28" font-size="13" fill="#d2e6eb">Languages in these projects (by bytes)</text>
+  <svg x="4%" y="41" width="92%" height="10">
+    <clipPath id="bar"><rect width="100%" height="10" rx="5"/></clipPath>
+    <g clip-path="url(#bar)">
+      <rect x="0.00000%" width="52.49360%" height="10" fill="#70e0d0"/>
+      <rect x="52.49360%" width="42.71676%" height="10" fill="#ffd073"/>
+      <rect x="95.21036%" width="4.00290%" height="10" fill="#a1baff"/>
+      <rect x="99.21326%" width="0.78674%" height="10" fill="#d49df2"/>
+    </g>
+  </svg>
+  <g class="wide">
+    <use xlink:href="#lang0" x="4%" y="87"/>
+    <use xlink:href="#lang1" x="27%" y="87"/>
+    <use xlink:href="#lang2" x="50%" y="87"/>
+    <use xlink:href="#lang3" x="73%" y="87"/>
+  </g>
+  <g class="narrow">
+    <use xlink:href="#lang0" x="4%" y="76"/>
+    <use xlink:href="#lang1" x="51%" y="76"/>
+    <use xlink:href="#lang2" x="4%" y="99"/>
+    <use xlink:href="#lang3" x="51%" y="99"/>
+  </g>
+</svg>

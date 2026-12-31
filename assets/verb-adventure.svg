@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <title>Verb Adventure</title>
+  <defs>
+    <linearGradient id="bg" x2=".3" y2="1"><stop stop-color="#3a3a4d"/><stop offset="1" stop-color="#0e2235"/></linearGradient>
+    <linearGradient id="paper" x2=".45" y2="1"><stop stop-color="#ffe892"/><stop offset="1" stop-color="#ffb43d"/></linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="32" fill="url(#bg)"/>
+  <path d="M19 74c-46 39 46 78 107 33 60-45-17-77-47-66" fill="none" stroke="#c9a35d" stroke-width="2" stroke-dasharray="4 7"/>
+  <g transform="rotate(-17 77 87)">
+    <rect x="34" y="36" width="70" height="92" rx="11" fill="#279695"/>
+    <rect x="34" y="32" width="70" height="92" rx="11" fill="#65ddcf"/>
+    <path d="M48 49h28M48 60h20" stroke="#238485" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(11 97 85)">
+    <rect x="60" y="36" width="71" height="96" rx="11" fill="#da782c"/>
+    <rect x="60" y="31" width="71" height="96" rx="11" fill="url(#paper)" stroke="#fff0b7" stroke-width="2"/>
+    <path d="M80 89 95 52l16 37M85 78h20" stroke="#293447" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M82 106h26m-26 0 7-6m-7 6 7 6m19-6-7-6m7 6-7 6" stroke="#9b5426" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M118 12q1 15 15 17-14 1-15 17-2-16-16-17 14-2 16-17M25 105q1 10 11 12-10 1-11 12-1-11-11-12 10-2 11-12" fill="#fff2b9"/>
+  <circle cx="32" cy="23" r="3" fill="#ffd473"/>
+</svg>

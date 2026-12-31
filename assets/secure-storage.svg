@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <title>SecureStorage</title>
+  <defs>
+    <linearGradient id="bg" x2=".65" y2="1"><stop stop-color="#175663"/><stop offset="1" stop-color="#0a2031"/></linearGradient>
+    <linearGradient id="case" x2=".25" y2="1"><stop stop-color="#9af5e3"/><stop offset="1" stop-color="#2eb8b5"/></linearGradient>
+    <linearGradient id="steel"><stop stop-color="#629daa"/><stop offset=".4" stop-color="#f2ffff"/><stop offset="1" stop-color="#a3cbd6"/></linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="32" fill="url(#bg)"/>
+  <g stroke="#62cfcf" opacity=".36" stroke-width="2" fill="none">
+    <path d="M0 46h24l35 35m-59 33h18l42-42m100-20h-25L74 113m86-16h-23l-29-29M92 160v-28l25-25M24 0v20l12 12M52 160v-17l22-22"/>
+    <circle cx="35" cy="31" r="4"/><circle cx="22" cy="48" r="3"/><circle cx="136" cy="97" r="3"/>
+  </g>
+  <path d="M32 105l47-22 54 24-47 25Z" fill="#071c29" opacity=".6" transform="translate(0 8)"/>
+  <path d="M53 82V61c0-26 19-44 35-38 11 4 15 11 15 25v23" fill="none" stroke="#2d717c" stroke-width="13"/>
+  <path d="M59 84V60c0-26 19-42 34-35 10 5 12 13 12 25v19" fill="none" stroke="url(#steel)" stroke-width="12"/>
+  <path d="M41 70 98 47l23 11-58 24Z" fill="#b1fff1"/>
+  <path d="M41 70v49l22 12V82Z" fill="#1a938e"/>
+  <path d="M63 82l58-24v49l-58 24Z" fill="url(#case)"/>
+  <path d="M63 129V82l58-24" stroke="#e1fff9" stroke-width="2.5" fill="none"/>
+  <path d="M89 99c-11-2-5-19 4-19 7 0 8 10 2 16l3 11-12 5Z" fill="#0d404e"/>
+  <circle cx="34" cy="31" r="3" fill="#ffc961"/><circle cx="136" cy="97" r="3" fill="#ffc961"/>
+</svg>
